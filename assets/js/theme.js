@@ -3,7 +3,7 @@
 
   var storageKey = "deepak-kandel-theme";
   var root = document.documentElement;
-  var theme = "navy";
+  var theme = "light";
 
   function validTheme(value) {
     return value === "navy" || value === "light";
@@ -23,17 +23,19 @@
     var button = document.getElementById("theme-toggle");
     if (button) {
       var target = theme === "navy" ? "light" : "navy";
-      var label = "Switch to " + target + " theme (currently " + theme + ")";
+      var targetName = target === "light" ? "cream" : "navy";
+      var currentName = theme === "light" ? "cream" : "navy";
+      var label = "Switch to " + targetName + " theme (currently " + currentName + ")";
       button.setAttribute("aria-label", label);
       button.setAttribute("title", label);
-      button.querySelector("[data-theme-toggle-label]").textContent = target === "light" ? "Light" : "Navy";
+      button.querySelector("[data-theme-toggle-label]").textContent = target === "light" ? "Cream" : "Navy";
       button.hidden = false;
       // Recalculate the responsive menu after the control or label changes width.
       window.dispatchEvent(new Event("resize"));
     }
 
     var browserColor = document.querySelector('meta[name="theme-color"]');
-    if (browserColor) browserColor.setAttribute("content", theme === "navy" ? "#0b172a" : "#ffffff");
+    if (browserColor) browserColor.setAttribute("content", theme === "navy" ? "#0b172a" : "#f7f1e3");
 
     if (persist) {
       try {
@@ -63,7 +65,7 @@
 
   window.addEventListener("storage", function (event) {
     if (event.key === storageKey || event.key === null) {
-      applyTheme(validTheme(event.newValue) ? event.newValue : "navy", false);
+      applyTheme(validTheme(event.newValue) ? event.newValue : "light", false);
     }
   });
 }());
