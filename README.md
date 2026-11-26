@@ -41,3 +41,9 @@ bundle exec jekyll serve --config _config.yml,_config.dev.yml
 Open http://localhost:4000. Restart Jekyll after changing configuration files.
 
 The publishing workflow uses GitHub’s preinstalled Pages dependencies and does not require local Ruby setup.
+
+## Academic profile design
+
+The homepage uses a compact academic layout in `_pages/about.html`. Shared typography and layout live in `_sass/_editorial.scss`. The cream/navy toggle uses `_sass/_theme.scss` and `assets/js/theme.js`.
+
+Edit `_data/selected_publications.yml` to choose the papers shown on the homepage. Each entry refers to an existing publication permalink, so titles and metadata stay in sync with `_publications/`.

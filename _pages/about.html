@@ -10,87 +10,89 @@ redirect_from:
   - /about.html
 ---
 
-<main id="main-content" class="research-home">
-  <section class="home-hero" aria-labelledby="home-title">
-    <div class="home-hero-copy">
-      <p class="home-eyebrow">Machine learning researcher · RIT</p>
-      <h1 id="home-title">Building adaptive AI that learns with calibrated confidence.</h1>
-      <p class="home-intro">Final-year Imaging Science Ph.D. student at Rochester Institute of Technology. My research interests span Bayesian optimization, hyperspectral image analysis, uncertainty quantification and calibration of LLMs, and lifelong/continual learning.</p>
-      <p class="home-availability"><span class="home-availability-dot" aria-hidden="true"></span><span>Open to Machine Learning Engineer and Data Scientist internships (Summer 2027), full-time roles starting in 2027, and postdoctoral research opportunities in uncertainty quantification and calibration, out-of-distribution (OOD) generalization, and lifelong learning.</span></p>
-      <div class="home-actions">
-        <a class="home-button home-button-primary" href="{{ '/publications/' | relative_url }}">Explore my research <span aria-hidden="true">→</span></a>
-        <a class="home-button home-button-secondary" href="{{ '/cv/' | relative_url }}">View CV</a>
-        <a class="home-contact" href="mailto:{{ site.author.email | escape }}">Get in touch <span aria-hidden="true">↗</span></a>
-      </div>
-      <ul class="home-highlights" aria-label="Publication highlights">
-        <li><a href="{{ '/publications/probabilistic-low-rank-moment-propagation/' | relative_url }}"><strong>MLSP</strong> 2026 <span>Oral + poster</span></a></li>
-        <li><a href="{{ '/publications/low-rank-bayesian-adaptation/' | relative_url }}"><strong>AAAI Symposium Series</strong> 2026</a></li>
-        <li><a href="{{ '/publications/adaptive-robust-continual-learning/' | relative_url }}"><strong>FUSION</strong> 2024</a></li>
-      </ul>
+<main id="main-content" class="academic-home">
+  <section id="about" class="academic-intro" aria-labelledby="profile-title">
+    <div class="academic-bio">
+      <h1 id="profile-title">Deepak Kandel</h1>
+      <p class="academic-role"><strong>Final-year Ph.D. student</strong>, Imaging Science<br>Rochester Institute of Technology</p>
+      <p>I work on <strong>continual learning and reliable model adaptation</strong>. I study how models can learn from new tasks and data while preserving prior knowledge and expressing uncertainty that reflects the reliability of their predictions. My research spans probabilistic and Bayesian inference, hyperspectral foundation models, and uncertainty quantification and calibration of large language models.</p>
+      <p>I am advised by <a href="https://www.rit.edu/directory/dxdcis-dimah-dera">Dr. Dimah Dera</a> at the <a href="https://www.rit.edu/science/multidisciplinary-vision-research-laboratory">Multidisciplinary Vision Research Laboratory</a>, Chester F. Carlson Center for Imaging Science, RIT.</p>
     </div>
-    <figure class="home-portrait">
-      <div class="home-portrait-frame"><img src="{{ '/images/headshot.png' | relative_url }}" alt="Deepak Kandel" width="656" height="830" fetchpriority="high"></div>
-      <figcaption>Ph.D. student at Rochester Institute of Technology, advised by <a href="https://www.rit.edu/directory/dxdcis-dimah-dera">Dr. Dimah Dera</a> at the <a href="https://www.rit.edu/science/multidisciplinary-vision-research-laboratory">Multidisciplinary Vision Research Laboratory</a>.</figcaption>
-    </figure>
+    <figure class="academic-portrait"><img src="{{ '/images/headshot.png' | relative_url }}" alt="Deepak Kandel" width="160" height="160" fetchpriority="high"></figure>
   </section>
 
-  <section class="home-section" aria-labelledby="focus-title">
-    <div class="home-section-heading home-interests-heading">
-      <p class="home-eyebrow">Research interests</p>
-      <h2 id="focus-title" class="home-interest-topics">
-        <span>Lifelong / Continual Learning, Uncertainty Quantification and Calibration</span>
-        <span>Probabilistic / Bayesian Inference, Hyperspectral Foundation Models</span>
-      </h2>
-    </div>
-    <div class="home-directions">
-      <article><span class="home-index" aria-hidden="true"></span><h3>Bayesian Inference</h3><p>Bayesian approaches to efficient and uncertainty-guided learning.</p></article>
-      <article><span class="home-index" aria-hidden="true"></span><h3>Hyperspectral Image Analysis</h3><p>Static and temporal hyperspectral analysis, foundation model pretraining, classification, land cover segmentation, and change detection.</p></article>
-      <article><span class="home-index" aria-hidden="true"></span><h3>Uncertainty Quantification and Calibration of LLMs</h3><p>Probabilistic adaptation of language models, with a focus on predictive uncertainty, calibration, and reliable generalization.</p></article>
-      <article><span class="home-index" aria-hidden="true"></span><h3>Lifelong / Continual Learning</h3><p>Learning new tasks while preserving prior knowledge through variational inference, probabilistic experts, and adaptive model representations.</p></article>
-    </div>
-  </section>
+  <aside class="academic-opportunities" aria-labelledby="opportunities-title">
+    <h2 id="opportunities-title">Open to opportunities in 2027</h2>
+    <p>Machine Learning Engineer and Data Scientist internships (Summer 2027), full-time roles starting in 2027, and postdoctoral research opportunities in uncertainty quantification and calibration, out-of-distribution (OOD) generalization, and lifelong learning.</p>
+    <a href="mailto:{{ site.author.email | escape }}">Contact me</a>
+  </aside>
 
-  <section class="home-section" aria-labelledby="work-title">
-    <div class="home-section-heading home-heading-row">
-      <div><p class="home-eyebrow">Selected publications</p><h2 id="work-title">Recent research</h2></div>
-      <a class="home-text-link" href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">→</span></a>
-    </div>
-    <div class="home-work-grid">
-      <article class="home-work">
-        <a class="home-work-visual" href="{{ '/publications/probabilistic-low-rank-moment-propagation/' | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ '/images/research/probabilistic-adapter.svg' | relative_url }}" alt="" width="720" height="340" loading="lazy"></a>
-        <div class="home-work-body">
-          <p class="home-work-meta">MLSP 2026 <span>Oral + poster</span></p>
-          <h3><a href="{{ '/publications/probabilistic-low-rank-moment-propagation/' | relative_url }}">Probabilistic Low-Rank Adaptation of Large Language Models via Moment Propagation</a></h3>
-          <p>Propagating uncertainty through low-rank adapters to improve confidence calibration in language model fine-tuning.</p>
-          <a class="home-text-link" href="https://ieeexplore.ieee.org/document/11772608">Read paper <span aria-hidden="true">↗</span></a>
-        </div>
-      </article>
-      <article class="home-work">
-        <a class="home-work-visual" href="{{ '/publications/probabilistic-mixture-of-experts/' | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ '/images/research/continual-experts.svg' | relative_url }}" alt="" width="720" height="340" loading="lazy"></a>
-        <div class="home-work-body">
-          <p class="home-work-meta">AIRC 2026 <span>Continual learning</span></p>
-          <h3><a href="{{ '/publications/probabilistic-mixture-of-experts/' | relative_url }}">Continual Learning with Probabilistic Mixture of Experts via Variational Moment Propagation</a></h3>
-          <p>A probabilistic mixture-of-experts approach to sequential learning that models uncertainty while limiting catastrophic forgetting.</p>
-          <a class="home-text-link" href="https://doi.org/10.1109/AIRC69745.2026.11631476">Read paper <span aria-hidden="true">↗</span></a>
-        </div>
-      </article>
-    </div>
-  </section>
+  <nav class="academic-profile-links" aria-label="Contact and research profiles">
+    <a href="mailto:{{ site.author.email | escape }}">Email</a>
+    <a href="{{ '/cv/' | relative_url }}">CV</a>
+    <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
+    <a href="https://github.com/{{ site.author.github | escape }}">GitHub</a>
+    <a href="https://www.linkedin.com/in/{{ site.author.linkedin | escape }}">LinkedIn</a>
+  </nav>
 
-  <section class="home-section" aria-labelledby="news-title">
-    <div class="home-section-heading"><p class="home-eyebrow">Updates</p><h2 id="news-title">Research milestones</h2></div>
-    <ol class="home-news">
+  <section class="academic-section" aria-labelledby="news-title">
+    <h2 id="news-title" class="academic-section-title">Research milestones</h2>
+    <ol class="academic-news">
       <li><time datetime="2026-11">Nov 2026</time><p>Our paper <a href="{{ '/publications/beyond-one-pixel/' | relative_url }}">“Beyond One Pixel: Parameter-Efficient Spatial Context Adaptation for Hyperspectral Image Classification”</a> was published in the Proceedings of the AAAI Symposium Series.</p></li>
       <li><time datetime="2026-11">Nov 2026</time><p>Our paper <a href="{{ '/publications/low-rank-bayesian-adaptation/' | relative_url }}">“Low-Rank Bayesian Structured Adaptation of Large Language Models”</a> was published in the Proceedings of the AAAI Symposium Series.</p></li>
       <li><time datetime="2026-09">Sep 2026</time><p>Our <a href="{{ '/publications/probabilistic-low-rank-moment-propagation/' | relative_url }}">probabilistic low-rank adaptation paper</a> was presented as an oral and poster at IEEE MLSP 2026.</p></li>
       <li><time datetime="2026-04">Apr 2026</time><p>Our work on <a href="{{ '/publications/probabilistic-mixture-of-experts/' | relative_url }}">continual learning with probabilistic mixtures of experts</a> appeared at AIRC 2026.</p></li>
       <li><time datetime="2024-07">Jul 2024</time><p>Our paper on <a href="{{ '/publications/adaptive-robust-continual-learning/' | relative_url }}">adaptive robust continual learning through Bayesian uncertainty propagation</a> appeared at FUSION 2024.</p></li>
     </ol>
-    <details class="home-earlier"><summary>Earlier milestones</summary><ol class="home-news"><li><time datetime="2023-07">Jul 2023</time><p>Passed my Ph.D. qualifying examination.</p></li><li><time datetime="2022-08">Aug 2022</time><p>Started my Ph.D. in Imaging Science at Rochester Institute of Technology.</p></li></ol></details>
+    <details class="academic-earlier"><summary>Earlier milestones</summary><ol class="academic-news"><li><time datetime="2023-07">Jul 2023</time><p>Passed my Ph.D. qualifying examination.</p></li><li><time datetime="2022-08">Aug 2022</time><p>Started my Ph.D. in Imaging Science at Rochester Institute of Technology.</p></li></ol></details>
   </section>
 
-  <section id="contact" class="home-contact-band" aria-labelledby="contact-title">
-    <div><p class="home-eyebrow">Let’s connect</p><h2 id="contact-title">Interested in continual learning and reliable AI?</h2><p>Get in touch to discuss research in uncertainty, calibration, and adaptive machine learning.</p></div>
-    <a class="home-button home-button-primary" href="mailto:{{ site.author.email | escape }}">Email me <span aria-hidden="true">↗</span></a>
+  <section id="research" class="academic-section" aria-labelledby="focus-title">
+    <h2 id="focus-title" class="academic-section-title">Research</h2>
+    <div class="academic-interest-summary">
+      <p>Lifelong / Continual Learning, Uncertainty Quantification and Calibration</p>
+      <p>Probabilistic / Bayesian Inference, Hyperspectral Foundation Models</p>
+    </div>
+    <div class="academic-topics">
+      <article class="academic-topic"><h3>Bayesian Inference</h3><p>Bayesian approaches to efficient and uncertainty-guided learning.</p></article>
+      <article class="academic-topic"><h3>Hyperspectral Image Analysis</h3><p>Static and temporal hyperspectral analysis, foundation model pretraining, classification, land cover segmentation, and change detection.</p></article>
+      <article class="academic-topic"><h3>Uncertainty Quantification and Calibration of LLMs</h3><p>Probabilistic adaptation of language models, with a focus on predictive uncertainty, calibration, and reliable generalization.</p></article>
+      <article class="academic-topic"><h3>Lifelong / Continual Learning</h3><p>Learning new tasks while preserving prior knowledge through variational inference, probabilistic experts, and adaptive model representations.</p></article>
+    </div>
+    <figure class="academic-diagram">
+      <img src="{{ '/images/research/probabilistic-adapter.svg' | relative_url }}" alt="Conceptual illustration of uncertainty passing from a language model through a probabilistic low-rank adapter to predictions." width="720" height="340" loading="lazy">
+      <figcaption>Conceptual overview of probabilistic low-rank adaptation and uncertainty propagation.</figcaption>
+    </figure>
+  </section>
+
+  <section id="selected-publications" class="academic-section" aria-labelledby="work-title">
+    <div class="academic-section-row"><h2 id="work-title" class="academic-section-title">Selected publications</h2><a href="{{ '/publications/' | relative_url }}">All publications</a></div>
+    <div class="academic-publications">
+      {% for selected in site.data.selected_publications %}
+        {% assign post = site.publications | where: 'permalink', selected.permalink | first %}
+        {% if post %}{% include publication-single.html %}{% endif %}
+      {% endfor %}
+    </div>
+  </section>
+
+  <section id="experience" class="academic-section" aria-labelledby="experience-title">
+    <div class="academic-section-row"><h2 id="experience-title" class="academic-section-title">Experience</h2><a href="{{ '/experience/' | relative_url }}">Full experience</a></div>
+    <ol class="academic-timeline">
+      <li><span class="academic-when">Current</span><div><h3>Graduate Research Assistant</h3><p class="academic-where">Rochester Institute of Technology</p><p>Continual learning, Bayesian uncertainty propagation, hyperspectral foundation models, and reliable adaptation of language and vision models.</p></div></li>
+      <li><span class="academic-when">May–Aug 2025</span><div><h3>Machine Learning Scientist Intern</h3><p class="academic-where">MRIMath Inc. · Birmingham, AL</p><p>Medical image segmentation and parameter-efficient adaptation for brain tumor segmentation.</p></div></li>
+      <li><span class="academic-when">2022–2023</span><div><h3>Graduate Teaching Assistant</h3><p class="academic-where">Rochester Institute of Technology</p><p>Probability &amp; Statistics with Python and Fundamentals of Imaging Science.</p></div></li>
+      <li><span class="academic-when">2020–2022</span><div><h3>Machine Learning Engineer</h3><p class="academic-where">Evolve · Kathmandu, Nepal</p><p>Demand forecasting, recommendation systems, and distribution route optimization.</p></div></li>
+      <li><span class="academic-when">Mar–Dec 2020</span><div><h3>Data Scientist</h3><p class="academic-where">Docsumo · Kathmandu, Nepal</p><p>Document information retrieval, OCR, computer vision, and deployment on Google Cloud.</p></div></li>
+    </ol>
+    <h3 class="academic-subhead">Education</h3>
+    <ol class="academic-timeline">
+      <li><span class="academic-when">2022–present</span><div><h3>Ph.D. in Imaging Science</h3><p class="academic-where">Rochester Institute of Technology</p><p>Passed the Ph.D. qualifying examination in July 2023.</p></div></li>
+      <li><span class="academic-when">2015–2019</span><div><h3>Bachelor’s Degree in Electronics &amp; Communication Engineering</h3><p class="academic-where">Pulchowk Campus, Institute of Engineering, Tribhuvan University · Lalitpur, Nepal</p><p>Merit-based four-year scholarship.</p></div></li>
+    </ol>
+  </section>
+
+  <section id="contact" class="academic-section academic-contact" aria-labelledby="contact-title">
+    <h2 id="contact-title" class="academic-section-title">Contact</h2>
+    <p>For research collaborations, internships, full-time roles, or postdoctoral opportunities, <a href="mailto:{{ site.author.email | escape }}">email me at {{ site.author.email | escape }}</a>.</p>
   </section>
 </main>
