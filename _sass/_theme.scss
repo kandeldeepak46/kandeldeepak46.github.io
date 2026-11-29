@@ -7,28 +7,28 @@ $site-accent: #5eead4;
 $site-accent-hover: #99f6e4;
 $site-rule: #2b405a;
 
-/* Cream is the default; navy remains available in the theme toggle. */
+/* White is the default; navy remains available in the theme toggle. */
 :root {
   background: var(--site-bg);
   color-scheme: light;
-  --site-bg: #f7f1e3;
-  --site-surface: #fffaf0;
+  --site-bg: #ffffff;
+  --site-surface: #ffffff;
   --site-title: #000000;
   --site-copy: #111111;
   --site-accent: #0b4f8a;
   --site-accent-hover: #083b68;
-  --site-rule: #d9cfba;
-  --site-raised: #eee4ce;
-  --site-field-border: #b6a98e;
-  --site-nav-bg: rgba(247,241,227,.97);
-  --site-banner-bg: #eee4ce;
-  --site-banner-border: #cbb88e;
+  --site-rule: #dce1e7;
+  --site-raised: #f3f5f7;
+  --site-field-border: #a8b2bf;
+  --site-nav-bg: rgba(255,255,255,.97);
+  --site-banner-bg: #f3f5f7;
+  --site-banner-border: #c7d3df;
   --site-banner-copy: #111111;
-  --site-code-bg: #eee6d6;
-  --site-muted-code: #4b4840;
+  --site-code-bg: #f3f5f7;
+  --site-muted-code: #4b5563;
   --site-string: #075766;
   --site-number: #855400;
-  --site-row-hover: rgba(238,228,206,.55);
+  --site-row-hover: rgba(243,245,247,.75);
 }
 
 :root[data-theme="navy"] {

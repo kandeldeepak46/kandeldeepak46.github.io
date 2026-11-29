@@ -23,19 +23,19 @@
     var button = document.getElementById("theme-toggle");
     if (button) {
       var target = theme === "navy" ? "light" : "navy";
-      var targetName = target === "light" ? "cream" : "navy";
-      var currentName = theme === "light" ? "cream" : "navy";
+      var targetName = target === "light" ? "light" : "navy";
+      var currentName = theme === "light" ? "light" : "navy";
       var label = "Switch to " + targetName + " theme (currently " + currentName + ")";
       button.setAttribute("aria-label", label);
       button.setAttribute("title", label);
-      button.querySelector("[data-theme-toggle-label]").textContent = target === "light" ? "Cream" : "Navy";
+      button.querySelector("[data-theme-toggle-label]").textContent = target === "light" ? "Light" : "Navy";
       button.hidden = false;
       // Recalculate the responsive menu after the control or label changes width.
       window.dispatchEvent(new Event("resize"));
     }
 
     var browserColor = document.querySelector('meta[name="theme-color"]');
-    if (browserColor) browserColor.setAttribute("content", theme === "navy" ? "#0b172a" : "#f7f1e3");
+    if (browserColor) browserColor.setAttribute("content", theme === "navy" ? "#0b172a" : "#ffffff");
 
     if (persist) {
       try {
