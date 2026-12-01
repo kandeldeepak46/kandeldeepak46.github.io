@@ -46,11 +46,11 @@ body.site-theme {
   color: var(--site-copy);
   h1, h2, h3, h4 { color: var(--site-title); }
   p { margin: 0 0 16px; }
-  .academic-intro { display: grid; grid-template-columns: minmax(0, 1fr) 160px; gap: 36px; align-items: start; padding-top: 56px; }
+  .academic-intro { display: grid; grid-template-columns: minmax(0, 1fr) 200px; gap: 36px; align-items: start; padding-top: 56px; }
   .academic-bio h1 { margin: 0 0 8px; font-size: clamp(2.1rem, 5vw, 2.8rem); font-weight: 700; line-height: 1.15; letter-spacing: -.025em; }
   .academic-role { margin: 0 0 22px; font-size: 15px; line-height: 1.6; }
   .academic-portrait { display: block; margin: 8px 0 0; }
-  .academic-portrait img { display: block; width: 160px; height: 160px; margin: 0; border-radius: 50%; border: 1px solid var(--site-rule); object-fit: cover; object-position: center 22%; }
+  .academic-portrait img { display: block; width: 200px; height: 200px; margin: 0; border-radius: 50%; border: 1px solid var(--site-rule); object-fit: cover; object-position: center 22%; }
   .academic-opportunities { margin-top: 12px; padding: 18px 20px; background: var(--site-banner-bg); border-left: 3px solid var(--site-accent); border-radius: 0 6px 6px 0; color: var(--site-banner-copy); }
   .academic-opportunities h2 { margin: 0 0 7px; font: 600 16px/1.5 var(--academic-sans); color: inherit; }
   .academic-opportunities p { margin: 0 0 8px; font-size: 16px; line-height: 1.75; }
@@ -97,7 +97,7 @@ body.site-theme {
   .academic-home { padding: 0 20px; }
   .academic-home .academic-intro { grid-template-columns: 1fr; gap: 22px; padding-top: 32px; }
   .academic-home .academic-portrait { order: -1; margin: 0; }
-  .academic-home .academic-portrait img { width: 120px; height: 120px; }
+  .academic-home .academic-portrait img { width: 150px; height: 150px; }
   .academic-home .academic-section { padding-top: 36px; scroll-margin-top: 140px; }
   .academic-home .academic-timeline li { grid-template-columns: 1fr; gap: 5px; }
   .academic-home .academic-news li { grid-template-columns: 70px minmax(0, 1fr); gap: 12px; }
