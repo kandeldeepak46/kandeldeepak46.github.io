@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Deepak Kandel"
 title_separator          : "-"
 name                     : &name "Deepak Kandel"
-description              : &description "Imaging Science Ph.D. Student"
+description              : &description "Imaging Science Ph.D. Candidate"
 url                      : https://kandeldeepak46.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "kandeldeepak46/kandeldeepak46.github.io"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Deepak Kandel"
   avatar           : "headshot.png"
-  bio              : "Imaging Science Ph.D. Student"
+  bio              : "Imaging Science Ph.D. Candidate"
   location         : "Rochester, New York"
   employer         :
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"

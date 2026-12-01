@@ -12,7 +12,7 @@ redirect_from:
 ## Education and Research
 
 **Ph.D. in Imaging Science**, Rochester Institute of Technology
-Started August 2022; passed the qualifying examination in July 2023.
+Started in August 2022, passed the qualifying examination in July 2023, and advanced to candidacy on December 1, 2026.
 
 Research in lifelong and continual learning with [Dr. Dimah Dera](https://www.rit.edu/directory/dxdcis-dimah-dera) at the [Multidisciplinary Vision Research Laboratory](https://www.rit.edu/science/multidisciplinary-vision-research-laboratory).
 
