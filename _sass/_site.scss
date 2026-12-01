@@ -100,7 +100,7 @@ body.site-theme {
 body.site-theme {
   .masthead__menu { display: flex; align-items: center; gap: 16px; }
   .greedy-nav { flex: 1; min-width: 0; }
-  .theme-toggle { display: inline-flex; flex: 0 0 auto; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 9px 12px; color: var(--site-title); background: var(--site-surface); border: 1px solid var(--site-field-border); border-radius: 6px; font-size: .875rem; font-weight: 650; line-height: 1; cursor: pointer; }
+  .theme-toggle { display: inline-flex; flex: 0 0 auto; align-items: center; justify-content: center; width: 44px; min-height: 44px; padding: 10px; color: var(--site-title); background: var(--site-surface); border: 1px solid var(--site-field-border); border-radius: 6px; cursor: pointer; }
   .theme-toggle:hover { color: var(--site-accent); background: var(--site-raised); }
   .theme-toggle[hidden] { display: none; }
   .theme-toggle svg { width: 18px; height: 18px; flex-shrink: 0; }
@@ -110,8 +110,6 @@ body.site-theme {
 :root[data-theme="light"] .theme-icon-moon { display: block; }
 
 @media (max-width: 480px) {
-  body.site-theme .theme-toggle { width: 44px; padding: 10px; }
-  body.site-theme .theme-toggle [data-theme-toggle-label] { display: none; }
   body.site-theme .masthead__menu-item--lg { padding-right: 8px; }
   body.site-theme .greedy-nav .visible-links li:first-child a { margin-right: 8px; font-size: 16px; }
 }
