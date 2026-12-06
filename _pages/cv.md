@@ -49,5 +49,3 @@ Lalitpur, Bagmati, Nepal · November 2015–September 2019
   - Contributed to a face recognition system for document verification using Indian driving licenses.
   - Improved image quality through skewness detection, pixel correction, and enhancements using traditional filtering techniques and computer vision algorithms.
   - Developed and deployed AI applications on Google Cloud Platform.
-
-[Read more about my experience]({{ '/experience/' | relative_url }}).
