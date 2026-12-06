@@ -3,7 +3,5 @@ main:
     url: /#research
   - title: "Publications"
     url: /publications/
-  - title: "Experience"
-    url: /experience/
   - title: "CV"
     url: /cv/
