@@ -35,7 +35,7 @@ jobs:
           test ! -e _site/experience/index.html
           test -s _site/teaching/index.html
           test -s _site/assets/css/main.css
-          test -s _site/files/Resume__Kandel__Deepak.pdf
+          test -s _site/files/Resume_Kandel_Deepak.pdf
           test ! -e _site/CNAME
           test ! -e _site/files/CV.pdf
           test ! -e _site/talks/index.html
