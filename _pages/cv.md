@@ -7,7 +7,7 @@ redirect_from:
   - /resume
 ---
 
-[Download my CV (PDF)]({{ '/files/Resume__Kandel__Deepak.pdf' | relative_url }}).
+[Download my CV (PDF)]({{ '/files/Resume_Kandel_Deepak.pdf' | relative_url }}).
 
 ## Education and Research
 

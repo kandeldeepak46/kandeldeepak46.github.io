@@ -5,7 +5,7 @@ permalink: /projects/
 author_profile: true
 ---
 
-Selected projects from my [resume]({{ '/files/Resume__Kandel__Deepak.pdf' | relative_url }}).
+Selected projects from my [resume]({{ '/files/Resume_Kandel_Deepak.pdf' | relative_url }}).
 
 ## Machine Learning and Language Models
 
